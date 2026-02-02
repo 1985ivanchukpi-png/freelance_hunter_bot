@@ -1,0 +1,4 @@
+feedparser>=6.0.0
+telethon>=1.28.0
+requests>=2.31.0
+python-telegram-bot>=20.0

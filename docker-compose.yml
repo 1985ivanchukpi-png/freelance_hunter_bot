@@ -1,0 +1,9 @@
+services:
+  freelance_bot:
+    build: .
+    container_name: freelance_hunter_final
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - /root/freelance_bot/orders.db:/app/orders.db
